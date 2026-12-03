@@ -1,2 +1,2 @@
 # primus
-primus for LLM
+The way to LLM.
